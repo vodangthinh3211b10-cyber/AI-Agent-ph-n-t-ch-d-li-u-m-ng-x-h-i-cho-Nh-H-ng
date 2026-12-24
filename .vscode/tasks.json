@@ -1,0 +1,81 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build BigFood AI Agent (Debug C11)",
+      "type": "shell",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "windows": {
+        "command": "powershell",
+        "args": [
+          "-NoProfile",
+          "-Command",
+          "New-Item -ItemType Directory -Force -Path build | Out-Null; gcc -std=c11 -Wall -Wextra -Werror -pedantic -g -Iinclude src/main.c src/collector.c src/sorter.c src/analyzer.c src/reporter.c src/web_server.c -o build/social_agent.exe -lws2_32"
+        ]
+      },
+      "linux": {
+        "command": "make",
+        "args": ["debug"]
+      },
+      "osx": {
+        "command": "make",
+        "args": ["debug"]
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Bien dich du an C11 voi co nghiem ngat -std=c11 -Wall -Wextra -Werror -pedantic"
+    },
+    {
+      "label": "Build BigFood AI Agent (Release)",
+      "type": "shell",
+      "windows": {
+        "command": "powershell",
+        "args": [
+          "-NoProfile",
+          "-Command",
+          "New-Item -ItemType Directory -Force -Path build | Out-Null; gcc -std=c11 -Wall -Wextra -Werror -pedantic -O2 -Iinclude src/main.c src/collector.c src/sorter.c src/analyzer.c src/reporter.c src/web_server.c -o build/social_agent.exe -lws2_32"
+        ]
+      },
+      "linux": {
+        "command": "make",
+        "args": ["all"]
+      },
+      "osx": {
+        "command": "make",
+        "args": ["all"]
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Run Localhost Server (Port 8080)",
+      "type": "shell",
+      "dependsOn": "Build BigFood AI Agent (Debug C11)",
+      "windows": {
+        "command": ".\\build\\social_agent.exe"
+      },
+      "linux": {
+        "command": "./build/social_agent"
+      },
+      "osx": {
+        "command": "./build/social_agent"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Quick Launch BigFood + Browser",
+      "type": "shell",
+      "windows": {
+        "command": ".\\start_bigfood.bat"
+      },
+      "linux": {
+        "command": "make && (./build/social_agent & sleep 1 && xdg-open http://127.0.0.1:8080)"
+      },
+      "osx": {
+        "command": "make && (./build/social_agent & sleep 1 && open http://127.0.0.1:8080)"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

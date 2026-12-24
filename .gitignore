@@ -1,0 +1,12 @@
+# Bảo vệ token & phiên đăng nhập nhạy cảm
+data/fanpages.csv
+data/sessions.csv
+data/users.csv
+
+# Thư mục backup giao diện cũ không cần đưa lên
+web_backup_gold/
+web_backup_green/
+
+# File tạm
+*.bak
+*.tmp

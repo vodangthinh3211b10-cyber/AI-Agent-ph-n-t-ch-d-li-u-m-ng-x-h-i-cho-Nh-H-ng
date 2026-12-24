@@ -1,0 +1,50 @@
+item_id,category,name,unit,price_vnd,price_display,is_available
+"M01","Khai vị","Ngô chiên","đĩa",40000,"40.000đ/đĩa",0
+"M02","Khai vị","Khoai chiên","đĩa",40000,"40.000đ/đĩa",1
+"M03","Khai vị","Bánh mì chiên","đĩa",20000,"20.000đ/đĩa",1
+"M04","Khai vị","Bánh bao chiên","đĩa",30000,"30.000đ/đĩa",1
+"M05","Súp các loại","Súp cá hồi","bát",20000,"20.000đ/bát",1
+"M06","Súp các loại","Súp cua","bát",25000,"25.000đ/bát",1
+"M07","Súp các loại","Súp hải sản","bát",25000,"25.000đ/bát",1
+"M08","Súp các loại","Súp gà ngô kem","bát",15000,"15.000đ/bát",1
+"M09","Súp các loại","Súp rau thôn dã","bát",20000,"20.000đ/bát",1
+"M10","Súp các loại","Súp lươn","bát",20000,"20.000đ/bát",1
+"M11","Rau theo mùa","Rau bò khai xào tỏi","đĩa",50000,"50.000đ/đĩa",1
+"M12","Rau theo mùa","Rau dớn xào đu đủ","đĩa",50000,"50.000đ/đĩa",1
+"M13","Rau theo mùa","Rau bí xào","đĩa",40000,"40.000đ/đĩa",1
+"M14","Rau theo mùa","Rau muống xào","đĩa",40000,"40.000đ/đĩa",1
+"M15","Rau theo mùa","Mùng tơi xào","đĩa",40000,"40.000đ/đĩa",1
+"M16","Rau theo mùa","Rau lang xào","đĩa",40000,"40.000đ/đĩa",1
+"M17","Rau theo mùa","Ngọn su su xào","đĩa",40000,"40.000đ/đĩa",1
+"M18","Rau theo mùa","Rau bí xào nấm tươi","đĩa",70000,"70.000đ/đĩa",1
+"M19","Nộm và Salad","Nộm ngó sen tôm thịt","đĩa",180000,"180.000đ/đĩa",1
+"M20","Nộm và Salad","Nộm sứa phồng tôm","đĩa",60000,"60.000đ/đĩa",1
+"M21","Nộm và Salad","Nộm dưa cà","đĩa",40000,"40.000đ/đĩa",1
+"M22","Nộm và Salad","Nộm rau má","đĩa",50000,"50.000đ/đĩa",1
+"M23","Nộm và Salad","Nộm rau dớn","đĩa",50000,"50.000đ/đĩa",1
+"M24","Nộm và Salad","Nộm hoa chuối","đĩa",50000,"50.000đ/đĩa",1
+"M25","Nộm và Salad","Salat rau trộn cá ngừ","đĩa",100000,"100.000đ/đĩa",1
+"M26","Nộm và Salad","Salat rau trộn","đĩa",60000,"60.000đ/đĩa",1
+"M27","Nộm và Salad","Salat rau mầm","đĩa",60000,"60.000đ/đĩa",1
+"M28","Nộm và Salad","Salat củ quả","đĩa",100000,"100.000đ/đĩa",1
+"M29","Nộm và Salad","Salat dầu dấm","đĩa",50000,"50.000đ/đĩa",1
+"M30","Gà ta","Gà tần thuốc bắc ngải cứu","con",350000,"350.000đ/con",1
+"M31","Gà ta","Gà hấp lá chanh","mâm 6 / mâm 8",200000,"200.000đ/mâm 6 - 230.000đ/mâm 8",1
+"M32","Gà ta","Gà ủ muối hột","con",400000,"400.000đ/con",1
+"M33","Gà ta","Gà nướng ngũ vị","con",400000,"400.000đ/con",1
+"M34","Gà ta","Gà xào nấm tươi","đĩa",200000,"200.000đ/đĩa",1
+"M35","Gà ta","Gà hấp cải xanh nấm hương","đĩa",250000,"250.000đ/đĩa",1
+"M36","Gà ta","Gà hấp mắm nhĩ","đĩa",250000,"250.000đ/đĩa",1
+"M37","Gà ta","Gỏi gà xé chua ngọt","1/2 con",200000,"200.000đ/1/2 con",1
+"M38","Gà ta","Gà sốt dầu hào","1/2 con",230000,"230.000đ/1/2 con",1
+"M39","Gà ta","Gà rang muối","1/2 con",230000,"230.000đ/1/2 con",1
+"M40","Gà ta","Gà rang gừng","1/2 con",200000,"200.000đ/1/2 con",1
+"M41","Gà ta","Gà xào gừng","1/2 con",200000,"200.000đ/1/2 con",1
+"M42","Gà ta","Canh gà gừng","1/2 con",200000,"200.000đ/1/2 con",1
+"M43","Gà ta","Gà chiên mắm","1 con",350000,"350.000đ/1 con",1
+"M44","Gà ta","Gà quay mật ong","1 con",400000,"400.000đ/1 con",1
+"M45","Gà đen","Gà đen nướng mọi","con",500000,"500.000đ/con",1
+"M46","Gà đen","Gà đen hấp lá chanh","con",500000,"500.000đ/con",1
+"M47","Gà đen","Gà đen ủ muối hột","con",500000,"500.000đ/con",1
+"M48","Gà đen","Gà đen xào gừng","con",500000,"500.000đ/con",1
+"M49","Gà đen","Lẩu gà đen dân tộc","nồi 1 con",700000,"700.000đ/nồi 1 con",1

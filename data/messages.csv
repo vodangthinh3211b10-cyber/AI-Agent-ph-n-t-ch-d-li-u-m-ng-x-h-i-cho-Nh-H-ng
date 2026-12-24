@@ -1,0 +1,160 @@
+id,fanpage_id,platform,sender_id,sender_name,direction,message_text,created_at,is_external_fb
+1,1,"Facebook","fb_acc_minhtuan","Nguyễn Minh Tuấn (Acc FB #2)","INBOUND","Chào Fanpage BigFood, tối nay 19h30 mình cần đặt bàn cho 6 người khu yên tĩnh được không ạ?","2026-11-27 13:50:00",0
+2,1,"Facebook","fb_acc_minhtuan","Nguyễn Minh Tuấn (Acc FB #2)","OUTBOUND","Chào bạn Minh Tuấn! Bộ phận Đặt bàn BigFood đã giữ bàn VIP 6 người lúc 19h30 tối nay cho bạn rồi ạ.","2026-11-27 13:52:00",0
+3,2,"Instagram","ig_acc_lananh","Trần Lan Anh (Instagram)","INBOUND","Shop ơi đơn giao Pizza bò xào mã #BF209 vừa nhận bị nguội và thiếu 1 phần nước ngọt!","2026-11-27 14:02:00",0
+4,2,"Instagram","ig_test_khach_1","Khach Instagram Test","INBOUND","Cho minh xin menu va dia chi nha hang","2026-11-29 16:34:40",0
+5,2,"Instagram","ig_test_khach_1","Khach Instagram Test","INBOUND","Cho minh xin menu va dia chi nha hang","2026-11-29 16:35:00",0
+6,2,"Instagram","ig_test_khach_1","Khach Instagram Test","OUTBOUND","Da BigFood gui menu cho ban qua Instagram DM a!","2026-11-29 16:35:00",0
+7,2,"Instagram","ig_test_khach_1","Khach Instagram Test","OUTBOUND","Da BigFood gui menu cho ban qua Instagram DM a!","2026-11-29 16:35:19",0
+8,2,"Instagram","ig_test_khach_1","Khach Instagram Test","INBOUND","Cho minh xin menu va dia chi nha hang","2026-11-29 16:35:34",0
+9,2,"Instagram","ig_test_khach_1","Khach Instagram Test","OUTBOUND","Da BigFood gui menu cho ban qua Instagram DM a!","2026-11-29 16:35:34",0
+10,2,"Instagram","ig_webhook_user_99","Instagram User (ig_webhook_user_99)","INBOUND","Nha hang con ban toi nay khong?","2026-11-29 16:35:35",1
+11,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Tôi muốn hỏi menu","2026-11-29 17:22:34",1
+12,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Dạ chào Võ Đăng Thịnh, BigFood phục vụ từ 08:00 - 22:00 mỗi ngày ạ! Món bán chạy nhất hiện tại: Pizza Bò Xào Phô Mai (189k), Bánh Mỳ Bò Nướng (65k) và Combo Gia Đình (349k). Bạn muốn đặt bàn hay đặt giao món nào ạ?","2026-11-29 17:22:34",1
+13,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Cho mình hỏi địa chỉ","2026-11-29 17:22:34",1
+14,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Hello","2026-11-29 17:22:34",1
+15,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-29 17:22:34",1
+16,1,"Facebook","29225404987129602","Anh Quynh","OUTBOUND","[BigFood Restaurant] Chào Anh Quynh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-29 17:22:34",1
+17,1,"Facebook","29225404987129602","Anh Quynh","INBOUND","Menu","2026-11-29 17:22:34",1
+18,1,"Facebook","29225404987129602","Anh Quynh","OUTBOUND","[BigFood Restaurant] Chào Anh Quynh! MENU BIGFOOD: • Pizza Bò Xào Phô Mai: 189k | Pizza Hải Sản: 209k • Bánh Mỳ Bò Nướng: 65k | Burger Bò Mỹ: 95k • Salad Trộn: 55k | Khoai Tây Chiên: 45k | Nước uống: 29k • Combo Gia Đình (4 người): 349k","2026-11-29 17:22:34",1
+19,1,"Facebook","29225404987129602","Anh Quynh","INBOUND","Địa chỉ","2026-11-29 17:22:34",1
+20,1,"Facebook","29225404987129602","Anh Quynh","OUTBOUND","[BigFood Restaurant] Chào Anh Quynh! ĐỊA CHỈ: Số 128 Nguyễn Trãi, Thanh Xuân, Hà Nội (có bãi đậu xe máy & ô tô miễn phí trước quán).","2026-11-29 17:22:34",1
+21,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] Chào Quang Huy! GIỜ MỞ CỬA: 08:00 - 22:00 tất cả các ngày (kể cả T7, CN & Lễ).","2026-11-29 17:22:34",1
+22,1,"Facebook","30304207639166886","Quang Huy","INBOUND","mình muốn đặt bàn","2026-11-29 17:22:34",1
+23,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] Chào Quang Huy! ĐẶT bàn: Quán vẫn còn bàn trống ạ! • Cho mình hỏi bạn đặt bàn để làm gì ạ (ăn gia đình/bạn bè, hẹn hò, sinh nhật hay tiếp khách) để shop chọn vị trí bàn phù hợp nhất? Hướng dẫn đặt nhanh: Nhắn giúp shop [Mục đích + Ngày giờ đến + Số người + Tên & SĐT] (hoặc gọi (04) 9500 9600), shop sẽ giữ chỗ đẹp ngay ạ!","2026-11-29 17:22:34",1
+24,1,"Facebook","30304207639166886","Quang Huy","INBOUND","bạn bè","2026-11-29 17:22:34",1
+25,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Quang Huy vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 17:22:34",1
+26,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Tên Anh Minh","2026-11-29 17:22:34",1
+27,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Sdt 0397499326","2026-11-29 17:22:34",1
+28,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] Chào Nguyễn Quang Minh! HOTLINE: (04) 9500 9600 (hỗ trợ 08:00 - 22:00 hằng ngày).","2026-11-29 17:22:34",1
+29,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Pass wiffi","2026-11-29 17:22:34",1
+30,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Quang Minh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 17:22:34",1
+31,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","INBOUND","alo","2026-11-29 17:22:34",1
+32,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-29 17:22:36",1
+33,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","cac","2026-11-29 17:27:18",1
+34,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","e","2026-11-29 17:27:18",1
+35,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 17:27:19",1
+36,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","??","2026-11-29 17:27:26",1
+37,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","thg cho","2026-11-29 17:27:36",1
+38,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 17:27:36",1
+39,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","toi muon dat ban","2026-11-29 17:27:56",1
+40,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] Chào Nguyễn Thanh Long! 📅 ĐẶT bàn: Quán vẫn còn bàn trống ạ! • Cho mình hỏi bạn đặt bàn để làm gì ạ (ăn gia đình/bạn bè, hẹn hò, sinh nhật hay tiếp khách) để shop chọn vị trí bàn phù hợp nhất? 📝 Hướng dẫn đặt nhanh: Nhắn giúp shop [Mục đích + Ngày giờ đến + Số người + Tên & SĐT] (hoặc gọi (04) 9500 9600), shop sẽ giữ chỗ đẹp ngay ạ!","2026-11-29 17:27:56",1
+41,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] Chào Nguyễn Thanh Long! ĐẶT bàn: Quán vẫn còn bàn trống ạ! • Cho mình hỏi bạn đặt bàn để làm gì ạ (ăn gia đình/bạn bè, hẹn hò, sinh nhật hay tiếp khách) để shop chọn vị trí bàn phù hợp nhất? Hướng dẫn đặt nhanh: Nhắn giúp shop [Mục đích + Ngày giờ đến + Số người + Tên & SĐT] (hoặc gọi (04) 9500 9600), shop sẽ giữ chỗ đẹp ngay ạ!","2026-11-29 17:28:12",1
+42,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","12h toi den","2026-11-29 17:28:12",1
+43,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 17:28:12",1
+44,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND",">>>","2026-11-29 17:28:24",1
+45,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","sdt 0123456789","2026-11-29 17:28:30",1
+46,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","INBOUND","alo shop","2026-11-29 18:24:11",1
+47,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","OUTBOUND","[BigFood Restaurant] Chào Lê Hoàng Phúc Lộc ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-29 18:24:12",1
+48,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","OUTBOUND","[BigFood Restaurant] Chào Lê Hoàng Phúc Lộc ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-29 18:24:25",1
+49,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","OUTBOUND","vip","2026-11-29 18:24:31",1
+50,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","c","2026-11-29 20:45:56",1
+51,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 20:45:57",1
+52,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","hi","2026-11-29 20:46:13",1
+53,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","có bàn k shop","2026-11-29 20:46:13",1
+54,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","hí ae","2026-11-29 20:46:13",1
+55,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 20:46:14",1
+56,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","g mới rep","2026-11-29 20:46:14",1
+57,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 20:46:15",1
+58,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 20:46:30",1
+59,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Cho t đặt bàn","2026-11-29 20:46:30",1
+60,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! 📅 ĐẶT bàn: Quán vẫn còn bàn trống ạ! • Cho mình hỏi bạn đặt bàn để làm gì ạ (ăn gia đình/bạn bè, hẹn hò, sinh nhật hay tiếp khách) để shop chọn vị trí bàn phù hợp nhất? 📝 Hướng dẫn đặt nhanh: Nhắn giúp shop [Mục đích + Ngày giờ đến + Số người + Tên & SĐT] (hoặc gọi (04) 9500 9600), shop sẽ giữ chỗ đẹp ngay ạ!","2026-11-29 20:46:31",1
+61,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","shop như sit","2026-11-29 20:46:31",1
+62,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! ĐẶT bàn: Quán vẫn còn bàn trống ạ! • Cho mình hỏi bạn đặt bàn để làm gì ạ (ăn gia đình/bạn bè, hẹn hò, sinh nhật hay tiếp khách) để shop chọn vị trí bàn phù hợp nhất? Hướng dẫn đặt nhanh: Nhắn giúp shop [Mục đích + Ngày giờ đến + Số người + Tên & SĐT] (hoặc gọi (04) 9500 9600), shop sẽ giữ chỗ đẹp ngay ạ!","2026-11-29 20:46:46",1
+63,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Sinh nhật của Long 12 , 25-03 , 100 người , Long + 090999999","2026-11-29 20:47:20",1
+64,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! 📅 ĐẶT bàn cho 100 khách: BigFood đã ghi nhận dịp đặc biệt của bạn! 📝 Hướng dẫn đặt nhanh: Bạn nhắn thêm Ngày giờ đến + Số người + Tên & SĐT để nhân viên giữ bàn đẹp nhất cho mình nhé!","2026-11-29 20:47:20",1
+65,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! ĐẶT bàn cho 100 khách: BigFood đã ghi nhận dịp đặc biệt của bạn! Hướng dẫn đặt nhanh: Bạn nhắn thêm Ngày giờ đến + Số người + Tên & SĐT để nhân viên giữ bàn đẹp nhất cho mình nhé!","2026-11-29 20:47:36",1
+66,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Ngày 25-3 , 4 g sáng , Long sdt : 0908999999","2026-11-29 20:49:53",1
+67,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! 📞 HOTLINE: (04) 9500 9600 (hỗ trợ 08:00 - 22:00 hằng ngày).","2026-11-29 20:49:53",1
+68,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! HOTLINE: (04) 9500 9600 (hỗ trợ 08:00 - 22:00 hằng ngày).","2026-11-29 20:50:09",1
+69,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","gay","2026-11-29 20:52:24",1
+70,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Địa chỉ","2026-11-29 20:58:21",1
+71,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! 📍 ĐỊA CHỈ: Số 128 Nguyễn Trãi, Thanh Xuân, Hà Nội (có bãi đậu xe máy & ô tô miễn phí trước quán).","2026-11-29 20:58:21",1
+72,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! ĐỊA CHỈ: Số 128 Nguyễn Trãi, Thanh Xuân, Hà Nội (có bãi đậu xe máy & ô tô miễn phí trước quán).","2026-11-29 20:58:37",1
+73,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","ban co dat ban khong a de shop len don","2026-11-29 21:01:35",1
+74,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Đơn má m","2026-11-29 22:08:38",1
+75,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Shop nói khách gay","2026-11-29 22:08:38",1
+76,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 22:08:39",1
+77,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","anh còn cần đặt bàn không ạ","2026-11-29 22:47:57",1
+78,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Đ","2026-11-29 22:48:14",1
+79,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Quang Minh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-29 22:48:15",1
+80,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Quang Minh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 12:12:06",1
+81,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh! ĐỊA CHỈ: Số 128 Nguyễn Trãi, Thanh Xuân, Hà Nội (có bãi đậu xe máy & ô tô miễn phí trước quán).","2026-11-30 12:12:06",1
+82,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 12:12:06",1
+83,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 12:12:06",1
+84,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","OUTBOUND","[BigFood Restaurant] Chào Lê Hoàng Phúc Lộc ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 12:12:06",1
+85,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Dạ chào Võ Đăng Thịnh, BigFood phục vụ từ 08:00 - 22:00 mỗi ngày ạ! Món bán chạy nhất hiện tại: Pizza Bò Xào Phô Mai (189k), Bánh Mỳ Bò Nướng (65k) và Combo Gia Đình (349k). Bạn muốn đặt bàn hay đặt giao món nào ạ?","2026-11-30 12:12:06",1
+86,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 12:12:06",1
+87,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Tôi muốn đánh giá","2026-11-30 12:33:13",1
+88,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 12:33:14",1
+89,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","🤖 [BigFood AI] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 12:42:58",1
+90,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","🤖 [BigFood AI] BigFood thành thật xin lỗi Nguyễn Quang Minh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 12:42:58",1
+91,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","🤖 [BigFood AI] Chào Phú Thịnh! 📍 ĐỊA CHỈ: Số 128 Nguyễn Trãi, Thanh Xuân, Hà Nội (có bãi đậu xe máy & ô tô miễn phí trước quán).","2026-11-30 12:42:58",1
+92,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","🤖 [BigFood AI] BigFood thành thật xin lỗi Phú Thịnh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 12:42:58",1
+93,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","🤖 [BigFood AI] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 12:42:58",1
+94,1,"Facebook","30043486475248816","Lê Hoàng Phúc Lộc","OUTBOUND","🤖 [BigFood AI] Chào Lê Hoàng Phúc Lộc ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 12:42:58",1
+95,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Tôi muốn đánh giá","2026-11-30 12:53:31",1
+96,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Võ Đăng Thịnh rất nhiều ạ! BigFood rất mong nhận được đánh giá từ bạn. Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 12:53:31",1
+97,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Hello","2026-11-30 12:57:10",1
+98,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 12:57:11",1
+99,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Tôi muốn đánh giá","2026-11-30 12:57:26",1
+100,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Võ Đăng Thịnh rất nhiều ạ! BigFood rất mong nhận được đánh giá từ bạn. Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 12:57:27",1
+101,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","4 sao đồ ăn nóng rất ngon không gian sạch sẽ","2026-11-30 12:58:03",1
+102,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Cảm ơn Võ Đăng Thịnh rất nhiều đã dành tặng 4 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Không gian & Vận hành). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 12:58:03",1
+103,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Tôi mún đánh giá","2026-11-30 13:21:17",1
+104,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Nguyễn Quang Minh rất nhiều ạ! BigFood rất mong nhận được đánh giá từ bạn. Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 13:21:18",1
+105,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","4.5 sao nhân viên nhiệt tình món ăn chuẩn vị","2026-11-30 13:22:30",1
+106,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] Cảm ơn Nguyễn Quang Minh rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Bếp & An toàn thực phẩm). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 13:22:30",1
+107,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","🤖 [BigFood AI] Chào Quang Huy! 📅 ĐẶT bàn: Quán vẫn còn bàn trống ạ! • Cho mình hỏi bạn đặt bàn để làm gì ạ (ăn gia đình/bạn bè, hẹn hò, sinh nhật hay tiếp khách) để shop chọn vị trí bàn phù hợp nhất? 📝 Hướng dẫn đặt nhanh: Nhắn giúp shop [Mục đích + Ngày giờ đến + Số người + Tên & SĐT] (hoặc gọi (04) 9500 9600), shop sẽ giữ chỗ đẹp ngay ạ!","2026-11-30 13:26:01",1
+108,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","🤖 [BigFood AI] BigFood thành thật xin lỗi Quang Huy vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 13:26:01",1
+109,1,"Facebook","30304207639166886","Quang Huy","INBOUND","tôi muốn đánh giá","2026-11-30 13:26:01",1
+110,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Quang Huy rất nhiều ạ! BigFood rất mong nhận được đánh giá từ bạn. Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 13:26:01",1
+111,1,"Facebook","30304207639166886","Quang Huy","INBOUND","5 sao phục vụ","2026-11-30 13:26:49",1
+112,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] Cảm ơn Quang Huy rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Phục vụ & CSKH). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 13:26:50",1
+113,1,"Facebook","30304207639166886","Quang Huy","INBOUND","5 sao không gian","2026-11-30 13:27:13",1
+114,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] Cảm ơn Quang Huy rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Không gian & Vận hành). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 13:27:13",1
+115,1,"Facebook","30304207639166886","Quang Huy","INBOUND","5 sao salad trộn","2026-11-30 13:27:29",1
+116,1,"Facebook","30304207639166886","Quang Huy","OUTBOUND","[BigFood Restaurant] Cảm ơn Quang Huy rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Bếp & An toàn thực phẩm). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 13:27:30",1
+117,3,"Telegram","5970445380","Huy Dang","INBOUND","/danhgia","2026-11-30 14:57:30",1
+118,3,"Telegram","5970445380","Huy Dang","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Huy Dang rất nhiều ạ! Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 14:57:30",1
+119,3,"Telegram","5970445380","Huy Dang","OUTBOUND","[BigFood Restaurant] ⭐ Bạn đã chọn 5 sao cho BigFood! Hãy nhắn cảm nhận của bạn về món ăn, phục vụ hoặc không gian để gửi đánh giá cho BigFood theo mẫu nhé (hoặc bấm nút bên dưới để gửi nhanh luôn ạ):","2026-11-30 14:57:34",1
+120,3,"Telegram","5970445380","Huy Dang","INBOUND","Đồ ăn ngon và nhân viên phục vụ nhanh","2026-11-30 14:57:54",1
+121,3,"Telegram","5970445380","Huy Dang","OUTBOUND","[BigFood Restaurant] Cảm ơn Huy Dang rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Phục vụ & CSKH). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 14:57:55",1
+122,3,"Telegram","5102244489",":3 (@meomaybe04)","INBOUND","/start","2026-11-30 15:18:43",1
+123,3,"Telegram","5102244489",":3 (@meomaybe04)","OUTBOUND","[BigFood Restaurant] Xin chào :3 (@meomaybe04)! Chào mừng bạn đến với Bot chăm sóc khách hàng BigFood. • Bấm nút bên dưới để gửi đánh giá 1–5 sao (hỗ trợ cả 4.5 sao) • Hoặc dùng nhanh lệnh: /danhgia • /menu • /datban • /diachi ạ!","2026-11-30 15:18:43",1
+124,3,"Telegram","5102244489",":3 (@meomaybe04)","INBOUND","/danhgia","2026-11-30 15:18:56",1
+125,3,"Telegram","5102244489",":3 (@meomaybe04)","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn :3 (@meomaybe04) rất nhiều ạ! Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 15:18:56",1
+126,3,"Telegram","5102244489",":3 (@meomaybe04)","OUTBOUND","[BigFood Restaurant] ⭐ Bạn đã chọn 5 sao cho BigFood! Hãy nhắn cảm nhận của bạn về món ăn, phục vụ hoặc không gian để gửi đánh giá cho BigFood theo mẫu nhé (hoặc bấm nút bên dưới để gửi nhanh luôn ạ):","2026-11-30 15:19:10",1
+127,3,"Telegram","5102244489",":3 (@meomaybe04)","INBOUND","món ăn ngon phục vụ tốt","2026-11-30 15:19:27",1
+128,3,"Telegram","5102244489",":3 (@meomaybe04)","OUTBOUND","[BigFood Restaurant] Cảm ơn :3 (@meomaybe04) rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Bếp & An toàn thực phẩm). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 15:19:28",1
+129,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Hello","2026-11-30 15:25:42",1
+130,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 15:25:43",1
+131,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Tôi muốn hỏi địa chỉ","2026-11-30 15:36:01",1
+132,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh! 📍 ĐỊA CHỈ: Số 128 Nguyễn Trãi, Thanh Xuân, Hà Nội (có bãi đậu xe máy & ô tô miễn phí trước quán).","2026-11-30 15:36:02",1
+133,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Tôi muốn đặt 100 bàn","2026-11-30 15:36:15",1
+134,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh! 📅 ĐẶT 100 BÀN (ĐOÀN LỚN / TIỆC): • Bạn đặt 100 bàn để tổ chức sự kiện gì ạ (tiệc sinh nhật, liên hoan công ty, họp lớp hay tiệc gia đình)? Để quán bố trí sảnh riêng, bàn ghép & trang trí phù hợp nhất! 📝 Hướng dẫn đặt 100 bàn: 1️⃣ Nhắn giúp shop: Mục đích tiệc + Ngày giờ đến + Số khách dự kiến 2️⃣ Chọn trước Set Menu / Combo Tiệc (ưu đãi giảm 10% cho đoàn từ 10 bàn) 3️⃣ Để lại Tên & SĐT để quản lý xác nhận giữ sảnh ngay ạ (Hotline: (04) 9500 9600).","2026-11-30 15:36:15",1
+135,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","T muốn đánh giá","2026-11-30 15:43:21",1
+136,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Phú Thịnh rất nhiều ạ! BigFood rất mong nhận được đánh giá từ bạn. Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 15:43:21",1
+137,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","1 sao - quán bắt chờ quá lâu","2026-11-30 15:43:43",1
+138,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh về trải nghiệm chưa như ý (1 sao)! Phản ánh của bạn đã được chuyển khẩn tới bộ phận Phục vụ & CSKH để kiểm tra và hỗ trợ khắc phục ngay lập tức ạ.","2026-11-30 15:43:43",1
+139,1,"Facebook","29236518769324646","Võ Đăng Thịnh","INBOUND","Hi","2026-11-30 21:39:46",1
+140,1,"Facebook","29236518769324646","Võ Đăng Thịnh","OUTBOUND","[BigFood Restaurant] Chào Võ Đăng Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 21:39:46",1
+141,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Xin chào","2026-11-30 23:22:36",1
+142,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Chào Phú Thịnh ạ! Bạn cần xem Menu, Địa chỉ, Giờ mở cửa, Đặt bàn hay Đặt ship cứ nhắn cho mình nhé!","2026-11-30 23:22:37",1
+143,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","Tôi muốn đánh giá","2026-11-30 23:22:44",1
+144,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Dạ cảm ơn Phú Thịnh rất nhiều ạ! BigFood rất mong nhận được đánh giá từ bạn. Bạn vui lòng gửi đánh giá cho BigFood theo mẫu: [Số sao 1-5 sao] + [Cảm nhận về món ăn, phục vụ hoặc không gian] Ví dụ: ""5 sao - Pizza bò xào nóng giòn, nhân viên rất nhiệt tình!"" ạ ⭐","2026-11-30 23:22:44",1
+145,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","1 sao- pizza quá dở","2026-11-30 23:22:57",1
+146,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh về trải nghiệm chưa như ý (1 sao)! Phản ánh của bạn đã được chuyển khẩn tới bộ phận Phục vụ & CSKH để kiểm tra và hỗ trợ khắc phục ngay lập tức ạ.","2026-11-30 23:22:58",1
+147,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","t muốn thay đổi đánh giá thành 5 sao - pizza rất ngon","2026-11-30 23:23:16",1
+148,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Cảm ơn Phú Thịnh rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Bếp & An toàn thực phẩm). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-11-30 23:23:18",1
+149,1,"Facebook","40873025922288715","Phú Thịnh","INBOUND","à không t đánh giá nhầm, t muốn đánh 1,5 sao thôi - pizza vẫn dở","2026-11-30 23:23:53",1
+150,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Phú Thịnh về trải nghiệm chưa như ý (1.5 sao)! Phản ánh của bạn đã được chuyển khẩn tới bộ phận Phục vụ & CSKH để kiểm tra và hỗ trợ khắc phục ngay lập tức ạ.","2026-11-30 23:23:54",1
+151,1,"Facebook","29861910966832509","Nguyễn Thanh Long","INBOUND","cc","2026-11-30 23:24:37",1
+152,1,"Facebook","29861910966832509","Nguyễn Thanh Long","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Thanh Long vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-11-30 23:24:38",1
+153,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Dì","2026-12-01 07:36:17",1
+154,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Quang Minh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-12-01 07:36:18",1
+155,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","ban muon dat ban hay sao a","2026-12-01 07:36:42",1
+156,1,"Facebook","27383517081345620","Nguyễn Quang Minh","INBOUND","Khong","2026-12-01 07:36:55",1
+157,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","[BigFood Restaurant] BigFood thành thật xin lỗi Nguyễn Quang Minh vì sự chậm trễ ạ! Bộ phận Phục vụ & CSKH đã tiếp nhận và đang ưu tiên xử lý đơn/bàn của bạn ngay lập tức.","2026-12-01 07:36:55",1
+158,1,"Facebook","27383517081345620","Nguyễn Quang Minh","OUTBOUND","bien","2026-12-01 07:37:03",1
+159,1,"Facebook","40873025922288715","Phú Thịnh","OUTBOUND","[BigFood Restaurant] Cảm ơn Phú Thịnh rất nhiều đã dành tặng 5 sao và lời nhận xét tuyệt vời cho BigFood! Đánh giá của bạn đã được ghi nhận vào hệ thống (Bộ phận Phục vụ & CSKH). Rất mong sớm được đón tiếp bạn lần tới ạ ❤️","2026-12-24 21:28:16",1

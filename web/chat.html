@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhắn tin với BigFood Restaurant — Cổng Khách Hàng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold: #169653;
+      --espresso: #1D2125;
+      --espresso-2: #2E3439;
+      --cream: #E8ECEB;
+      --surface: #FFFFFF;
+      --border: #CFD6D3;
+      --text: #1E2225;
+      --muted: #5C6469;
+      --fb: #1877F2;
+      --green: #16794C;
+      --green-bg: #E8F7EF;
+      --shadow: 0 12px 32px rgba(36, 39, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      background: #FFF;
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--espresso);
+    }
+
+    .brand-tag {
+      border: 2px solid var(--gold);
+      padding: 2px 8px;
+      border-radius: 6px;
+      letter-spacing: 1px;
+    }
+
+    .brand-tag span { color: var(--gold); }
+
+    .main-wrap {
+      max-width: 920px;
+      width: 100%;
+      margin: 16px auto 24px;
+      padding: 0 14px;
+      flex: 1;
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--espresso);
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    input[type="text"], select {
+      width: 100%;
+      font-family: inherit;
+      font-size: 13.5px;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #F9FBFA;
+      margin-bottom: 10px;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--fb);
+      box-shadow: 0 0 0 3px rgba(24, 119, 242, 0.14);
+    }
+
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+
+    .btn-primary { background: var(--fb); color: #FFF; }
+    .btn-gold { background: linear-gradient(135deg, #1FAD63, #117A45); color: #FFF; }
+    .btn-outline { background: #FFF; color: var(--text); border: 1px solid var(--border); }
+
+    .preset-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .acc-btn {
+      text-align: left;
+      border: 1px solid var(--border);
+      background: #F7FAF9;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .acc-btn.active {
+      border-color: var(--fb);
+      background: rgba(24, 119, 242, 0.08);
+      color: var(--fb);
+    }
+
+    /* Messenger Chat Box */
+    .chat-box {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 600px;
+    }
+
+    .chat-header {
+      background: linear-gradient(135deg, var(--espresso), var(--espresso-2));
+      color: #FFF;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .fp-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--fb);
+      border: 2px solid #FFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      background: #E7EBEA;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .msg-row {
+      display: flex;
+      flex-direction: column;
+      max-width: 80%;
+    }
+
+    /* Customer (myself) on RIGHT */
+    .msg-row.inbound {
+      align-self: flex-end;
+      align-items: flex-end;
+    }
+
+    /* Fanpage Reply on LEFT */
+    .msg-row.outbound {
+      align-self: flex-start;
+      align-items: flex-start;
+    }
+
+    .msg-bubble {
+      padding: 10px 14px;
+      border-radius: 16px;
+      font-size: 14px;
+      line-height: 1.45;
+      word-break: break-word;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    .msg-row.inbound .msg-bubble {
+      background: linear-gradient(135deg, #1FAD63, #137D47);
+      color: #FFF;
+      border-bottom-right-radius: 4px;
+    }
+
+    .msg-row.outbound .msg-bubble {
+      background: #FFF;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-bottom-left-radius: 4px;
+    }
+
+    .msg-time {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .quick-bar {
+      padding: 8px 12px;
+      background: #F7FAF9;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .q-btn {
+      border: 1px solid var(--border);
+      background: #FFF;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .q-btn:hover {
+      border-color: var(--gold);
+      background: #E6F6EC;
+    }
+
+    .chat-input-bar {
+      padding: 12px;
+      background: #FFF;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .chat-input-bar input {
+      margin-bottom: 0;
+      flex: 1;
+    }
+
+    @media (max-width: 760px) {
+      .main-wrap { grid-template-columns: 1fr; }
+      .chat-box { height: 500px; }
+    }
+
+  
+    
+    /* =====================================================================
+       THEME v4: ARCHITECTURAL GRAPHITE GREY • CRIMSON RED • CHAMPAGNE GOLD
+       Minimalist Typography (Zero Icons) + Silky Spring Selection Motion
+       ===================================================================== */
+    :root {
+      --bg: #ECEEEF;
+      --bg-soft: #E3E6EA;
+      --cream: #ECEEEF;
+      --surface: #FFFFFF;
+      --surface-alt: #F6F7F9;
+      --espresso: #17181C;
+      --espresso-2: #24262C;
+      --espresso-soft: #26282E;
+      --gold: #C81E2B;
+      --gold-light: #F5C443;
+      --gold-dark: #9E141F;
+      --gold-soft: #FDF2F3;
+      --accent-gold: #D99B16;
+      --accent-gold-bright: #F5C443;
+      --accent-gold-soft: #FEF7E0;
+      --crimson: #C81E2B;
+      --crimson-dark: #9A131E;
+      --crimson-bright: #E53945;
+      --text: #18191D;
+      --text-muted: #5F6670;
+      --muted: #5F6670;
+      --border: #D9DDE2;
+      --green: #B8810F;
+      --green-bg: #FEF6DC;
+      --amber: #D99B16;
+      --amber-bg: #FEF7E0;
+      --red: #C81E2B;
+      --red-bg: #FDECEC;
+      --fb: #2C3036;
+      --ig: #B51B28;
+      --tg: #A6760C;
+      --shadow-sm: 0 2px 10px rgba(18, 20, 24, 0.05);
+      --shadow-md: 0 12px 32px rgba(18, 20, 24, 0.08);
+    }
+
+    html { scroll-behavior: smooth; width: 100%; }
+
+    body {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      font-family: "Be Vietnam Pro", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(200, 30, 43, 0.05), transparent 44%),
+        radial-gradient(circle at 90% 10%, rgba(217, 155, 22, 0.08), transparent 46%),
+        linear-gradient(180deg, #EFEFF1 0%, #E7E9ED 100%) !important;
+      color: var(--text) !important;
+    }
+
+    /* Hide any remaining icon wrappers cleanly */
+    .sb-ico, .hub-ico, .food-motion-bg, .verified-tick { display: none !important; }
+
+    /* Custom Scrollbar & Text Selection: Crimson -> Gold */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #E5E7EB; }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #C81E2B, #D99B16);
+      border-radius: 999px;
+      border: 1.5px solid #E5E7EB;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(180deg, #DC2634, #EAB308);
+    }
+    ::selection { background: rgba(234, 179, 8, 0.28); color: #17181C; }
+
+    /* Top scroll progress beam: Crimson -> Gold */
+    #porscheScrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 9999;
+      pointer-events: none;
+      background: linear-gradient(90deg, #9E141F, #C81E2B, #EAB308, #F5C443) !important;
+      box-shadow: 0 0 12px rgba(200, 30, 43, 0.45) !important;
+      transition: width 0.08s linear;
+    }
+
+    /* Dark Architectural Sidebar (Charcoal Grey + Crimson-Gold Sliding Pill) */
+    .app-sidebar {
+      position: fixed;
+      background:
+        radial-gradient(circle at 18% 0%, rgba(200, 30, 43, 0.22), transparent 46%),
+        radial-gradient(circle at 90% 95%, rgba(217, 155, 22, 0.14), transparent 42%),
+        linear-gradient(180deg, #141518 0%, #1C1E22 55%, #16171B 100%) !important;
+      border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+      box-shadow: 12px 0 38px rgba(10, 11, 14, 0.26) !important;
+    }
+
+    .sb-logo {
+      border: 1.5px solid rgba(245, 196, 67, 0.72) !important;
+      background: linear-gradient(135deg, rgba(200, 30, 43, 0.26), rgba(217, 155, 22, 0.14)) !important;
+      color: #FFFFFF !important;
+      letter-spacing: 2.2px !important;
+    }
+    .sb-logo span { color: #F5C443 !important; }
+
+    .live-badge {
+      background: rgba(200, 30, 43, 0.18) !important;
+      border: 1px solid rgba(245, 196, 67, 0.44) !important;
+      color: #FDE68A !important;
+    }
+    @keyframes goldLivePulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(245, 196, 67, 0.75); }
+      70% { transform: scale(1.1); box-shadow: 0 0 0 7px rgba(245, 196, 67, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(245, 196, 67, 0); }
+    }
+    .live-dot {
+      background: #F5C443 !important;
+      animation: goldLivePulse 1.8s infinite !important;
+    }
+
+    .sb-group-title {
+      color: rgba(186, 192, 200, 0.52) !important;
+      letter-spacing: 1.35px !important;
+      padding: 12px 12px 6px !important;
+    }
+
+    /* Magnetic Sliding Active Pill inside Sidebar */
+    #sbActivePill {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      top: 0;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(125deg, #C81E2B 0%, #A91622 68%, #C48A14 140%);
+      border: 1px solid rgba(245, 196, 67, 0.5);
+      box-shadow: 0 10px 26px rgba(200, 30, 43, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0;
+      transform: translate3d(0, 0, 0);
+      transition:
+        transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.22s ease;
+    }
+    #sbActivePill::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      bottom: 8px;
+      width: 3.5px;
+      border-radius: 0 4px 4px 0;
+      background: #F5C443;
+      box-shadow: 0 0 10px rgba(245, 196, 67, 0.9);
+    }
+
+    .sb-nav { position: relative; z-index: 1; gap: 4px !important; }
+    .sb-item {
+      position: relative;
+      z-index: 1;
+      padding: 10px 14px !important;
+      border-radius: 12px !important;
+      color: rgba(230, 233, 238, 0.78) !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.1px;
+      transition:
+        color 0.24s ease,
+        background 0.24s ease,
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.24s ease !important;
+    }
+    .sb-item:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.065) !important;
+      color: #FFFFFF !important;
+      transform: translateX(5px) !important;
+    }
+    .sb-item:active { transform: scale(0.975) !important; }
+    .sb-item.active {
+      background: transparent !important;
+      border-color: transparent !important;
+      box-shadow: none !important;
+      color: #FFFFFF !important;
+      font-weight: 700 !important;
+      transform: translateX(2px) !important;
+    }
+    .app-sidebar:not(.pill-ready) .sb-item.active {
+      background: linear-gradient(125deg, #C81E2B 0%, #9E141F 100%) !important;
+      border-color: rgba(245, 196, 67, 0.45) !important;
+      box-shadow: 0 8px 22px rgba(200, 30, 43, 0.35) !important;
+    }
+
+    .sb-count {
+      background: rgba(255, 255, 255, 0.11) !important;
+      color: #FDE68A !important;
+    }
+    .sb-count.urgent {
+      background: #E53945 !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 0 10px rgba(229, 57, 69, 0.5);
+    }
+    .sb-user-card {
+      background: rgba(255, 255, 255, 0.045) !important;
+      border: 1px solid rgba(245, 196, 67, 0.24) !important;
+    }
+    #userSessionBadge {
+      background: rgba(245, 196, 67, 0.14) !important;
+      border-color: rgba(245, 196, 67, 0.42) !important;
+      color: #FDE68A !important;
+    }
+    #btnOpenUserModal {
+      border-color: rgba(245, 196, 67, 0.38) !important;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    #btnOpenUserModal:hover {
+      background: rgba(245, 196, 67, 0.18) !important;
+      transform: translateY(-1px);
+    }
+    #btnLogout {
+      background: rgba(200, 30, 43, 0.24) !important;
+      border-color: rgba(229, 57, 69, 0.48) !important;
+      color: #FFE4E6 !important;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    #btnLogout:hover {
+      background: rgba(200, 30, 43, 0.42) !important;
+      transform: translateY(-1px);
+    }
+
+    /* Topbar & Workspace Header */
+    .workspace-topbar, .topbar {
+      width: 100%;
+      background: rgba(245, 246, 248, 0.90) !important;
+      backdrop-filter: blur(18px) saturate(140%) !important;
+      border-bottom: 1px solid rgba(200, 30, 43, 0.15) !important;
+    }
+    body.copilot-open .workspace-topbar {
+      padding: 10px 18px !important;
+      gap: 8px !important;
+    }
+    body.copilot-open .ws-page-sub {
+      display: none !important;
+    }
+
+    /* Silky Modern Page Switch Animation */
+    .app-page.active {
+      animation: modernPageReveal 0.4s cubic-bezier(0.16, 1, 0.3, 1) both !important;
+    }
+    @keyframes modernPageReveal {
+      0% { opacity: 0; transform: translateY(12px) scale(0.993); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .app-page.active .kpi-grid .card {
+      animation: cardCascade 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .app-page.active .kpi-grid .card:nth-child(1) { animation-delay: 0.03s; }
+    .app-page.active .kpi-grid .card:nth-child(2) { animation-delay: 0.07s; }
+    .app-page.active .kpi-grid .card:nth-child(3) { animation-delay: 0.11s; }
+    .app-page.active .kpi-grid .card:nth-child(4) { animation-delay: 0.15s; }
+    @keyframes cardCascade {
+      0% { opacity: 0; transform: translateY(10px) scale(0.988); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Hero / Cover / Login Brand Banners: Graphite + Crimson + Gold */
+    .hero-section, .page-cover, .brand-panel {
+      background:
+        radial-gradient(circle at 86% 12%, rgba(245, 196, 67, 0.24), transparent 44%),
+        radial-gradient(circle at 10% 90%, rgba(200, 30, 43, 0.28), transparent 48%),
+        linear-gradient(135deg, #17181C 0%, #24262C 55%, #2D181B 100%) !important;
+      border: 1px solid rgba(245, 196, 67, 0.30) !important;
+      box-shadow: 0 18px 46px rgba(18, 20, 24, 0.18) !important;
+    }
+    .hero-eyebrow, .brand-badge, .dish-tag {
+      color: #F5C443 !important;
+      border-color: rgba(245, 196, 67, 0.42) !important;
+    }
+    /* Override green text-fill gradient on Hero Title */
+    .hero-title em, .brand-title em {
+      font-style: normal;
+      background: linear-gradient(120deg, #FEF08A 0%, #F5C443 52%, #E53945 100%) !important;
+      -webkit-background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+      background-clip: text !important;
+    }
+    .brand-tag span, .brand-title span {
+      color: #D99B16 !important;
+    }
+    .dish-card {
+      background: rgba(255, 255, 255, 0.06) !important;
+      border: 1px solid rgba(245, 196, 67, 0.24) !important;
+    }
+    .dish-stat { color: #FDE68A !important; }
+    .channel-pill {
+      background: rgba(255, 255, 255, 0.08) !important;
+      border: 1px solid rgba(245, 196, 67, 0.30) !important;
+      color: #F3F4F6 !important;
+    }
+
+    /* Section Headings Accent Bar: Crimson -> Gold */
+    .section-title::before {
+      background: linear-gradient(180deg, #C81E2B 0%, #EAB308 100%) !important;
+    }
+
+    /* Cards & Top Crimson-Gold Accent Line */
+    .card, .dept-card, .ch-card, .hub-card, .review-card, .issue-card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.97) !important;
+      border: 1px solid #DADEE3 !important;
+      transition:
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.28s ease,
+        border-color 0.24s ease !important;
+    }
+    .kpi-grid > .card, .channels-grid > .ch-card { overflow: hidden; }
+    .kpi-grid > .card::before, .channels-grid > .ch-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #C81E2B, #EAB308, #4B515A) !important;
+      transform: scaleX(0.3);
+      transform-origin: left center;
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .kpi-grid > .card:hover::before, .channels-grid > .ch-card:hover::before {
+      transform: scaleX(1);
+    }
+    .card:hover, .dept-card:hover, .ch-card:hover, .hub-card:hover {
+      border-color: rgba(200, 30, 43, 0.36) !important;
+      box-shadow: 0 14px 34px rgba(18, 20, 24, 0.09), 0 0 0 1px rgba(217, 155, 22, 0.22) !important;
+    }
+    .hub-card:hover, .dept-card:hover, .ch-card:hover, .kpi-grid > .card:hover {
+      transform: translateY(-3px) !important;
+    }
+    .hub-card:active, .dept-card:active, .ch-card:active {
+      transform: translateY(-1px) scale(0.985) !important;
+    }
+    .review-card:hover {
+      transform: translateX(4px) !important;
+      border-color: rgba(200, 30, 43, 0.38) !important;
+    }
+    .review-card.newly-added {
+      animation: highlightNewV4 1.5s ease !important;
+    }
+    @keyframes highlightNewV4 {
+      0% { box-shadow: 0 0 0 4px rgba(234, 179, 8, 0.55); background: #FEF7E0; }
+      100% { box-shadow: var(--shadow-sm); }
+    }
+    .spotlight-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.26s ease;
+      background: radial-gradient(280px circle at var(--mx, -999px) var(--my, -999px),
+        rgba(217, 155, 22, 0.12), rgba(200, 30, 43, 0.05) 44%, transparent 72%) !important;
+    }
+    .spotlight-card:hover::after { opacity: 1; }
+
+    /* Buttons: Crimson Primary, Charcoal Dark, Brushed Grey Outline */
+    .btn, .btn-submit {
+      position: relative;
+      overflow: hidden;
+      transition:
+        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.24s ease,
+        background 0.22s ease,
+        border-color 0.22s ease,
+        color 0.22s ease !important;
+    }
+    .btn:active, .btn-submit:active { transform: scale(0.965) !important; }
+
+    .btn-gold, .btn-primary, #btnSendMsg {
+      background: linear-gradient(135deg, #C81E2B 0%, #9E141F 100%) !important;
+      border: 1px solid rgba(245, 196, 67, 0.42) !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 6px 18px rgba(200, 30, 43, 0.26) !important;
+    }
+    .btn-gold:hover, .btn-primary:hover, #btnSendMsg:hover {
+      background: linear-gradient(135deg, #DC2634 0%, #B31724 100%) !important;
+      box-shadow: 0 10px 24px rgba(200, 30, 43, 0.36), 0 0 0 2px rgba(245, 196, 67, 0.28) !important;
+      transform: translateY(-1.5px) !important;
+    }
+
+    .btn-espresso {
+      background: linear-gradient(135deg, #1E2025 0%, #2C2F36 100%) !important;
+      border: 1px solid rgba(245, 196, 67, 0.52) !important;
+      color: #FDE68A !important;
+      box-shadow: 0 6px 18px rgba(20, 22, 26, 0.22) !important;
+    }
+    .btn-espresso:hover {
+      background: linear-gradient(135deg, #272A31 0%, #3A1D21 100%) !important;
+      color: #FFFFFF !important;
+      transform: translateY(-1.5px) !important;
+    }
+
+    .btn-outline {
+      background: #FFFFFF !important;
+      border: 1px solid #CFD4DC !important;
+      color: #1D2025 !important;
+    }
+    .btn-outline:hover {
+      border-color: #C81E2B !important;
+      background: #FDF2F3 !important;
+      color: #9E141F !important;
+      transform: translateY(-1px) !important;
+    }
+
+    /* Segmented Time Range Bar (.sales-range-bar!) with Smooth Sliding Indicator */
+    .sales-range-bar {
+      position: relative !important;
+      display: inline-flex !important;
+      align-items: center;
+      background: #E2E5EA !important;
+      border: 1px solid #D0D5DC !important;
+      padding: 4px !important;
+      border-radius: 999px !important;
+      gap: 2px !important;
+    }
+    #salesRangeSlider {
+      position: absolute;
+      top: 0;
+      left: 0;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #C81E2B 0%, #A41521 100%);
+      border: 1px solid rgba(245, 196, 67, 0.52);
+      box-shadow: 0 5px 14px rgba(200, 30, 43, 0.34);
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0;
+      transition:
+        transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+        width 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.28s ease,
+        opacity 0.2s ease;
+    }
+    .range-pill {
+      position: relative;
+      z-index: 1;
+      color: #454B54 !important;
+      transition: color 0.24s ease, transform 0.2s ease !important;
+    }
+    .range-pill:hover:not(.active) { color: #18191C !important; }
+    .range-pill.active {
+      background: transparent !important;
+      box-shadow: none !important;
+      color: #FFFFFF !important;
+    }
+    .sales-range-bar:not(.slider-ready) .range-pill.active {
+      background: linear-gradient(135deg, #C81E2B, #9E141F) !important;
+      box-shadow: 0 4px 12px rgba(200, 30, 43, 0.32) !important;
+    }
+
+    /* Star Filter Chips & Channel Buttons */
+    .star-chip, .channel-btn, .q-btn {
+      background: #FFFFFF !important;
+      border: 1px solid #D4D8DF !important;
+      color: #24272D !important;
+      transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+    .star-chip:hover, .channel-btn:hover, .q-btn:hover {
+      border-color: #D99B16 !important;
+      background: #FEF7E0 !important;
+      color: #7D5606 !important;
+      transform: translateY(-1px);
+    }
+    .star-chip.active, .channel-btn.active {
+      background: linear-gradient(135deg, #C81E2B, #9E141F) !important;
+      border-color: #D99B16 !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 5px 14px rgba(200, 30, 43, 0.28) !important;
+    }
+
+    /* Star Distribution & Share Progress Bars */
+    .star-dist-row {
+      transition: background 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+    .star-dist-row:hover {
+      background: rgba(217, 155, 22, 0.12) !important;
+      transform: translateX(3px);
+    }
+    .star-dist-row.active-star-row {
+      background: rgba(200, 30, 43, 0.10) !important;
+      box-shadow: inset 3px 0 0 #C81E2B;
+    }
+    .share-fill {
+      background: linear-gradient(90deg, #C81E2B, #EAB308) !important;
+    }
+
+    /* Sentiment Bar & Semantic Badges (Gold / Grey / Crimson — zero green!) */
+    .bar-pos { background: linear-gradient(90deg, #D99B16, #F5C443) !important; }
+    .bar-neu { background: #8E95A0 !important; }
+    .bar-neg { background: linear-gradient(90deg, #9E141F, #E53945) !important; }
+    .hashtags { color: #A6760C !important; }
+
+    .badge-gold {
+      background: #FEF6DC !important;
+      color: #9A6B06 !important;
+      border: 1px solid #F0D075 !important;
+    }
+    .badge-pos, .pill-pos {
+      background: #FEF6DC !important;
+      color: #9A6B06 !important;
+      border: 1px solid #F2D17A !important;
+    }
+    .badge-neg, .pill-neg, .badge-danger {
+      background: #FDECEC !important;
+      color: #B91C1C !important;
+      border: 1px solid #F5B7B1 !important;
+    }
+    .badge-neu, .pill-neu, .badge-muted {
+      background: #ECEFF3 !important;
+      color: #49505A !important;
+      border: 1px solid #D3D8E0 !important;
+    }
+
+    .ch-fb { background: #26292F !important; color: #FDE68A !important; border: 1px solid rgba(245, 196, 67, 0.38); }
+    .ch-ig { background: linear-gradient(135deg, #C81E2B, #9A131E) !important; color: #FFFFFF !important; }
+    .ch-tg { background: linear-gradient(135deg, #B8810F, #D99B16) !important; color: #FFFFFF !important; }
+
+    /* KPI Value Accents */
+    #kpiTotalRevenue, #salesKpiRev { color: #C81E2B !important; }
+    #kpiAvgStar { color: #B8810F !important; }
+
+    /* Copilot Highlight Halo: Gold + Crimson */
+    @keyframes copilotPulseRingV4 {
+      0% { box-shadow: 0 0 0 0 rgba(200, 30, 43, 0.65), 0 18px 40px rgba(217, 155, 22, 0.25); }
+      50% { box-shadow: 0 0 0 9px rgba(234, 179, 8, 0.28), 0 18px 42px rgba(200, 30, 43, 0.25); }
+      100% { box-shadow: 0 0 0 0 rgba(200, 30, 43, 0), 0 10px 28px rgba(18, 20, 24, 0.08); }
+    }
+    .copilot-highlight {
+      outline: 2.5px solid #D99B16 !important;
+      outline-offset: 3px;
+      animation: copilotPulseRingV4 1.05s ease-in-out 3 !important;
+    }
+
+    /* Floating Copilot Button & Dark Graphite-Crimson-Gold Drawer */
+    .copilot-fab {
+      border: 1px solid rgba(245, 196, 67, 0.65) !important;
+      background: linear-gradient(135deg, #18191D 0%, #3A161B 52%, #C81E2B 100%) !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 14px 34px rgba(18, 18, 22, 0.36), 0 0 0 3px rgba(245, 196, 67, 0.24) !important;
+    }
+    .copilot-fab:hover {
+      transform: translateY(-3px) scale(1.025) !important;
+      box-shadow: 0 18px 40px rgba(200, 30, 43, 0.42), 0 0 0 4px rgba(245, 196, 67, 0.36) !important;
+    }
+
+    .copilot-drawer {
+      background:
+        radial-gradient(circle at 92% 4%, rgba(200, 30, 43, 0.26), transparent 44%),
+        radial-gradient(circle at 12% 96%, rgba(234, 179, 8, 0.16), transparent 44%),
+        linear-gradient(180deg, #15161A 0%, #1E2025 58%, #16171B 100%) !important;
+      border-left: 1px solid rgba(245, 196, 67, 0.26) !important;
+    }
+    .copilot-sub { color: #F5C443 !important; }
+    .cp-chip {
+      border: 1px solid rgba(245, 196, 67, 0.34) !important;
+      background: rgba(200, 30, 43, 0.14) !important;
+      color: #FDE68A !important;
+      transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+    .cp-chip:hover {
+      background: rgba(200, 30, 43, 0.36) !important;
+      border-color: #F5C443 !important;
+      color: #FFFFFF !important;
+      transform: translateY(-2px) !important;
+    }
+    .cp-msg.user {
+      background: linear-gradient(135deg, #C81E2B, #9E141F) !important;
+      border: 1px solid rgba(245, 196, 67, 0.34);
+    }
+    .cp-msg.bot {
+      background: rgba(255, 255, 255, 0.065) !important;
+      border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    }
+    .copilot-form {
+      padding: 12px 14px !important;
+      gap: 8px !important;
+    }
+    .copilot-form input {
+      min-width: 0 !important;
+      flex: 1 1 0 !important;
+      border-color: rgba(245, 196, 67, 0.32) !important;
+    }
+    .copilot-form input:focus {
+      outline: none;
+      border-color: #F5C443 !important;
+      box-shadow: 0 0 0 3px rgba(245, 196, 67, 0.18) !important;
+    }
+    .copilot-form button {
+      flex-shrink: 0 !important;
+      white-space: nowrap !important;
+      padding: 10px 16px !important;
+      background: linear-gradient(135deg, #C81E2B, #A41521) !important;
+      border: 1px solid rgba(245, 196, 67, 0.42) !important;
+    }
+
+    /* Fanpage Chat & Login Harmonization */
+    .container { width: 100%; max-width: 1240px; }
+    .fp-pill {
+      transition: all 0.26s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    }
+    .fp-pill:hover:not(.active) {
+      background: rgba(255, 255, 255, 0.16) !important;
+      transform: translateY(-1px);
+    }
+    .fp-pill.active {
+      background: linear-gradient(135deg, #C81E2B, #9E141F) !important;
+      border-color: #F5C443 !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 6px 18px rgba(200, 30, 43, 0.38) !important;
+    }
+    .conv-item {
+      transition: background 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease !important;
+    }
+    .conv-item:hover { transform: translateX(3px); }
+    .conv-item.active {
+      background: #FDF2F3 !important;
+      border-color: rgba(200, 30, 43, 0.42) !important;
+      box-shadow: inset 3px 0 0 #C81E2B !important;
+    }
+    .msg-row.outbound .msg-bubble, .msg-bubble.outbound, .bubble.outbound, .bubble.staff {
+      background: linear-gradient(135deg, #C81E2B, #9E141F) !important;
+      color: #FFFFFF !important;
+      border: none !important;
+    }
+    .quick-prompts { background: #F5F6F8 !important; }
+    .chat-header {
+      background: linear-gradient(135deg, #191B1F 0%, #262930 100%) !important;
+      border-bottom: 2px solid #D99B16 !important;
+    }
+    .live-token-badge {
+      background: rgba(245, 196, 67, 0.18) !important;
+      color: #FDE68A !important;
+      border: 1px solid rgba(245, 196, 67, 0.45) !important;
+    }
+    .btn-login {
+      background: linear-gradient(135deg, #C81E2B 0%, #9E141F 100%) !important;
+      border: 1px solid rgba(245, 196, 67, 0.48) !important;
+      box-shadow: 0 10px 26px rgba(200, 30, 43, 0.34) !important;
+    }
+    .btn-login:hover {
+      background: linear-gradient(135deg, #DC2634 0%, #B31724 100%) !important;
+      transform: translateY(-2px) !important;
+    }
+    .demo-btn:hover {
+      border-color: #C81E2B !important;
+      background: #FDF2F3 !important;
+      transform: translateY(-2px) !important;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #C81E2B !important;
+      box-shadow: 0 0 0 3px rgba(200, 30, 43, 0.14) !important;
+    }
+    .toast-box {
+      background: #18191D !important;
+      border-left: 4px solid #EAB308 !important;
+    }
+
+  </style>
+</head>
+<body>
+
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-tag">BIG<span>FOOD</span></span>
+        <span>Cổng Khách Hàng — Nhắn Tin Với Fanpage</span>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <span style="font-size:12px; background:var(--green-bg); color:var(--green); padding:4px 10px; border-radius:999px; font-weight:700;">Chat trực tiếp 1.2s</span>
+        <a href="/fanpage" target="_blank" class="btn btn-outline" style="padding:6px 12px; font-size:12px;">Giao diện Nhà hàng (/fanpage)</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="main-wrap">
+    <!-- Left: Customer identity & Fanpage channel -->
+    <div class="card">
+      <div class="card-title">Tài khoản của bạn</div>
+
+      <label for="fanpageSelect">Nhắn tới Fanpage:</label>
+      <select id="fanpageSelect"></select>
+
+      <label>Chọn nhanh tài khoản hoặc tự nhập tên:</label>
+      <div class="preset-row" id="presetAccs">
+        <button type="button" class="acc-btn active" data-id="khach_fb_1" data-name="Minh Anh (Facebook)">Minh Anh (Facebook)</button>
+        <button type="button" class="acc-btn" data-id="khach_fb_2" data-name="Hoàng Nam (Facebook)">Hoàng Nam (Facebook)</button>
+        <button type="button" class="acc-btn" data-id="khach_ig_1" data-name="Lan Anh (Instagram)">Lan Anh (Instagram)</button>
+        <button type="button" class="acc-btn" data-id="khach_tg_1" data-name="Tuấn Kiệt (Telegram)">Tuấn Kiệt (Telegram)</button>
+      </div>
+
+      <label for="customName">Tên hiển thị của bạn:</label>
+      <input type="text" id="customName" value="Minh Anh (Facebook)" placeholder="Nhập tên của bạn..." />
+      <button type="button" class="btn btn-gold" id="btnApplyName" style="width:100%;">Áp dụng tên này</button>
+
+      <div style="margin-top:12px; font-size:12px; color:var(--muted); line-height:1.45;">
+        Mọi tin nhắn gửi từ đây sẽ hiện ngay bên màn hình <strong>Nhà hàng (/fanpage)</strong> và câu trả lời của Nhà hàng cũng hiện lại đây ngay lập tức!
+      </div>
+    </div>
+
+    <!-- Right: Live 2-way Chat -->
+    <div class="card chat-box">
+      <div class="chat-header">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <div class="fp-avatar">BF</div>
+          <div>
+            <div style="font-weight:800; font-size:15px;" id="fpTitle">BigFood Restaurant</div>
+            <div style="font-size:12px; opacity:0.85;">Đang nhắn với tư cách: <strong id="meDisplay">Minh Anh (Facebook)</strong></div>
+          </div>
+        </div>
+        <span style="font-size:11.5px; opacity:0.85;">8 AM - 10 PM</span>
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="quick-bar">
+        <button type="button" class="q-btn" data-msg="Chào BigFood, mình muốn đặt bàn 4 người tối nay lúc 19h30 nhé!">Đặt bàn 4 người</button>
+        <button type="button" class="q-btn" data-msg="Lẩu gà đen dân tộc mình mới gọi hơi bị nguội ạ, shop kiểm tra giúp mình!">Phản ánh món ăn</button>
+        <button type="button" class="q-btn" data-msg="Cho mình xin thực đơn và bảng giá hôm nay với ạ!">Hỏi menu &amp; giá</button>
+        <button type="button" class="q-btn" data-msg="Gà đen nướng mọi và súp cua bao nhiêu tiền ạ?">Hỏi giá gà đen</button>
+      </div>
+
+      <form class="chat-input-bar" id="chatForm">
+        <input type="text" id="chatInput" placeholder="Nhập tin nhắn gửi cho Fanpage BigFood..." required autocomplete="off" />
+        <button type="submit" class="btn btn-primary" id="btnSend">Gửi </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      let fanpages = [];
+      let activeFanpageId = 1;
+      let mySenderId = localStorage.getItem("bf_chat_sid") || "khach_fb_1";
+      let mySenderName = localStorage.getItem("bf_chat_sname") || "Minh Anh (Facebook)";
+      let lastHash = "";
+
+      document.getElementById("customName").value = mySenderName;
+      document.getElementById("meDisplay").textContent = mySenderName;
+
+      function escapeHtml(s) {
+        const d = document.createElement("div");
+        d.textContent = s == null ? "" : String(s);
+        return d.innerHTML;
+      }
+
+      function slugify(name) {
+        return "web_" + name.toLowerCase()
+          .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+          .replace(/đ/g, "d")
+          .replace(/[^a-z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "")
+          .slice(0, 32);
+      }
+
+      function getActiveFp() {
+        return fanpages.find(function (p) { return p.id === activeFanpageId; }) || fanpages[0] || null;
+      }
+
+      function renderFpSelect() {
+        const sel = document.getElementById("fanpageSelect");
+        sel.innerHTML = fanpages.map(function (p) {
+          return '<option value="' + p.id + '">' + escapeHtml(p.page_name) + ' (' + escapeHtml(p.platform) + ')</option>';
+        }).join("");
+        sel.value = String(activeFanpageId);
+        const fp = getActiveFp();
+        if (fp) document.getElementById("fpTitle").textContent = fp.page_name;
+      }
+
+      async function pollMessages() {
+        try {
+          const url = "/api/messages?fanpage_id=" + encodeURIComponent(activeFanpageId) +
+                      "&sender_id=" + encodeURIComponent(mySenderId);
+          const res = await fetch(url, { cache: "no-store" });
+          if (!res.ok) return;
+          const data = await res.json();
+
+          if (Array.isArray(data.fanpages) && data.fanpages.length > 0) {
+            const changed = JSON.stringify(data.fanpages.map(function (x) { return x.id + x.page_name; })) !==
+                            JSON.stringify(fanpages.map(function (x) { return x.id + x.page_name; }));
+            fanpages = data.fanpages;
+            if (!getActiveFp()) activeFanpageId = fanpages[0].id;
+            if (changed) renderFpSelect();
+          }
+
+          const fp = getActiveFp();
+          const msgs = data.messages || [];
+          const hash = activeFanpageId + "|" + mySenderId + "|" + msgs.length + "|" +
+                       (msgs.length ? msgs[msgs.length - 1].id : 0);
+          if (hash === lastHash) return;
+          lastHash = hash;
+
+          const box = document.getElementById("chatMessages");
+          const welcome = fp ? (
+            '<div class="msg-row outbound">' +
+              '<div class="msg-bubble"><strong>' + escapeHtml(fp.page_name) + '</strong><br/>' +
+              escapeHtml(fp.welcome_msg) + '</div>' +
+              '<div class="msg-time">Tin nhắn chào mừng tự động</div>' +
+            '</div>'
+          ) : "";
+
+          const body = msgs.map(function (m) {
+            const isMe = m.direction === "INBOUND";
+            return (
+              '<div class="msg-row ' + (isMe ? 'inbound' : 'outbound') + '">' +
+                '<div class="msg-bubble">' + escapeHtml(m.message_text) + '</div>' +
+                '<div class="msg-time">' +
+                  (isMe ? escapeHtml(mySenderName) : escapeHtml(fp ? fp.page_name : 'BigFood')) +
+                  ' • ' + escapeHtml(m.created_at) +
+                '</div>' +
+              '</div>'
+            );
+          }).join("");
+
+          box.innerHTML = welcome + body;
+          box.scrollTop = box.scrollHeight;
+        } catch (err) {
+          /* ignore */
+        }
+      }
+
+      document.getElementById("fanpageSelect").addEventListener("change", function (e) {
+        activeFanpageId = Number(e.target.value) || 1;
+        const fp = getActiveFp();
+        if (fp) document.getElementById("fpTitle").textContent = fp.page_name;
+        lastHash = "";
+        pollMessages();
+      });
+
+      document.querySelectorAll("#presetAccs .acc-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll("#presetAccs .acc-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          mySenderId = btn.getAttribute("data-id");
+          mySenderName = btn.getAttribute("data-name");
+          localStorage.setItem("bf_chat_sid", mySenderId);
+          localStorage.setItem("bf_chat_sname", mySenderName);
+          document.getElementById("customName").value = mySenderName;
+          document.getElementById("meDisplay").textContent = mySenderName;
+          lastHash = "";
+          pollMessages();
+        });
+      });
+
+      document.getElementById("btnApplyName").addEventListener("click", function () {
+        const val = document.getElementById("customName").value.trim();
+        if (!val) return;
+        document.querySelectorAll("#presetAccs .acc-btn").forEach(function (b) { b.classList.remove("active"); });
+        mySenderName = val;
+        mySenderId = slugify(val);
+        localStorage.setItem("bf_chat_sid", mySenderId);
+        localStorage.setItem("bf_chat_sname", mySenderName);
+        document.getElementById("meDisplay").textContent = mySenderName;
+        lastHash = "";
+        pollMessages();
+      });
+
+      document.querySelectorAll(".q-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const inp = document.getElementById("chatInput");
+          inp.value = btn.getAttribute("data-msg");
+          inp.focus();
+        });
+      });
+
+      document.getElementById("chatForm").addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const inp = document.getElementById("chatInput");
+        const text = inp.value.trim();
+        if (!text) return;
+        const btn = document.getElementById("btnSend");
+        const fp = getActiveFp();
+        btn.disabled = true;
+        try {
+          const res = await fetch("/api/messages/send", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              fanpage_id: fp ? fp.id : activeFanpageId,
+              platform: fp ? fp.platform : "Facebook",
+              sender_id: mySenderId,
+              sender_name: mySenderName,
+              message_text: text
+            })
+          });
+          if (res.ok) {
+            inp.value = "";
+            lastHash = "";
+            await pollMessages();
+          }
+        } finally {
+          btn.disabled = false;
+          inp.focus();
+        }
+      });
+
+      pollMessages();
+      window.setInterval(pollMessages, 1200);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      function bindSpotlights() {
+        document.querySelectorAll('.card, .login-shell, .role-card').forEach(function (el) {
+          if (el.dataset.spotBound) return;
+          el.dataset.spotBound = '1';
+          el.classList.add('spotlight-card');
+          el.addEventListener('pointermove', function (ev) {
+            var r = el.getBoundingClientRect();
+            el.style.setProperty('--mx', (ev.clientX - r.left) + 'px');
+            el.style.setProperty('--my', (ev.clientY - r.top) + 'px');
+          }, { passive: true });
+        });
+      }
+      bindSpotlights();
+    })();
+  </script>
+
+</body>
+</html>
